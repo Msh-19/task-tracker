@@ -1,4 +1,4 @@
-the <p align="center">
+<!-- <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
 
@@ -17,22 +17,56 @@ the <p align="center">
   <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
     <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
   <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
+</p> -->
   <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
   [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+##  Features 🚀
+
+✅ Add new tasks with timestamps
+
+✏️ Update existing task descriptions
+
+🗑️ Delete tasks by ID
+
+🚧 Mark tasks as in-progress or done
+
+📂 List tasks with optional filters (by status)
+
+💾 File-based data persistence (tasks.json)
+
+🎨 Colorful CLI output with live summaries
+
+## Tech stack
+
+🏗️ Tech Stack
+
+- Framework: NestJS
+
+- Language: TypeScript
+
+- Storage: Local JSON file (fs module)
+
+- Utilities: Node’s built-in path and fs modules
 
 ## Project setup
+
+
 
 ```bash
 $ npm install
 ```
 
+## project structure
+```bash
+src/
+├── task.service.ts       # Core logic (CRUD operations + status updates)
+├── users.controller.ts   # Example controller for users (if included)
+├── main.ts               # Entry point for NestJS application
+tasks.json   
+```
 ## Compile and run the project
-
 ```bash
 # development
 $ npm run start
@@ -44,17 +78,17 @@ $ npm run start:dev
 $ npm run start:prod
 ```
 
-## Run tests
+## Example Outputs
 
 ```bash
-# unit tests
-$ npm run test
+✅ Added new task [1]: "Write documentation"
+📊 1 total — 1 todo, 0 in-progress, 0 done.
 
-# e2e tests
-$ npm run test:e2e
+🚧 Task [1] marked as IN-PROGRESS!
+📊 1 total — 0 todo, 1 in-progress, 0 done.
 
-# test coverage
-$ npm run test:cov
+🏁 Task [1] marked as DONE!
+📊 1 total — 0 todo, 0 in-progress, 1 done.
 ```
 
 ## Deployment
@@ -63,12 +97,13 @@ When you're ready to deploy your NestJS application to production, there are som
 
 If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
 
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
-```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+## Project Url
+
+https://roadmap.sh/projects/task-tracker
+
+
+
 
 ## Resources
 
